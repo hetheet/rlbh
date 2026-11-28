@@ -39,19 +39,19 @@ export default function PremiumTrusteesSection() {
     },
     {
       id: 6,
-      name: "Mr. Dushyant Navinbhai Thacker",
-      designation: "Trustee",
-      image: t8,
-    },
-    {
-      id: 7,
-      name: "Mr. Dhimant Amritlal Ghelani",
+      name: "Mr. Dhimantbhai Amritlalbhai Ghelani",
       designation: "Trustee",
       image: t6,
     },
     {
+      id: 7,
+      name: "Mr. Dushyantbhai Navinbhai Thacker",
+      designation: "Trustee",
+      image: t8,
+    },
+    {
       id: 8,
-      name: "Mr. Vivek Ramkumar Barchha",
+      name: "Mr. Vivekbhai Ramkumar Barchha",
       designation: "Trustee",
       image: t7,
     },
