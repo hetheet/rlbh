@@ -2,25 +2,21 @@ import React from "react";
 import { motion } from "framer-motion";
 // IMPORTANT: Update this path to your actual logo file
 import logo from "../assets/circle-logo.png";
-import t1 from "../assets/t1.png";
 import t2 from "../assets/t2.png";
 import t3 from "../assets/t3.jpeg";
 import t4 from "../assets/t4.png";
 import t5 from "../assets/t5.png";
+import t6 from "../assets/t6.png";
+import t7 from "../assets/t7.png";
+import t8 from "../assets/t8.png";
 
 export default function PremiumTrusteesSection() {
   // --- TRUSTEE DATA ---
   const trustees = [
     {
-      id: 1,
-      name: "Mr. Hiralal Chunilal Manek",
-      designation: "President",
-      image: t1,
-    },
-    {
       id: 2,
       name: "Mr. Navinbhai Valjibhai Thacker",
-      designation: "Secretary",
+      designation: "President",
       image: t2,
     },
     {
@@ -36,10 +32,28 @@ export default function PremiumTrusteesSection() {
       image: t4,
     },
     {
-      id: 4,
+      id: 5,
       name: "Mr. Apurvabhai Harkantbhai Manek",
       designation: "Trustee",
       image: t5,
+    },
+    {
+      id: 6,
+      name: "Mr. Dushyant Navinbhai Thacker",
+      designation: "Trustee",
+      image: t8,
+    },
+    {
+      id: 7,
+      name: "Mr. Dhimant Amritlal Ghelani",
+      designation: "Trustee",
+      image: t6,
+    },
+    {
+      id: 8,
+      name: "Mr. Vivek Ramkumar Barchha",
+      designation: "Trustee",
+      image: t7,
     },
   ];
 
