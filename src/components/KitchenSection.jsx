@@ -105,6 +105,22 @@ export default function KitchenSection() {
   const nextSlide = () => setCurrent((prev) => (prev + 1) % slides.length);
   const prevSlide = () =>
     setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
+  const arrowNext = (e) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    sliderPausedUntil.current = Date.now() + MANUAL_PAUSE_MS;
+    nextSlide();
+  };
+  const arrowPrev = (e) => {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    sliderPausedUntil.current = Date.now() + MANUAL_PAUSE_MS;
+    prevSlide();
+  };
   const goToSlide = (index, e) => {
     if (e) e.stopPropagation();
     sliderPausedUntil.current = Date.now() + MANUAL_PAUSE_MS;
@@ -185,7 +201,7 @@ export default function KitchenSection() {
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "Fresh paneer cooked Punjabi style with onions, tomatoes and aromatic spices, served hot with flaky lachha paratha.",
+        "Fresh paneer sabji cooked Punjabi style with onions, tomatoes and aromatic spices, served hot.",
       highlights: ["Rich Punjabi Flavor", "Fresh Paneer", "Served Hot"],
       image: punjabi,
     },
@@ -386,6 +402,39 @@ export default function KitchenSection() {
             transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
           }
           
+          /* Navigation Arrows (same as home slider) */
+          .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: rgba(10, 20, 37, 0.75);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1.5px solid rgba(255, 255, 255, 0.3);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            z-index: 30;
+            outline: none;
+            padding: 0;
+          }
+          .nav-arrow:hover {
+            background: #CE9438;
+            color: #0A1425;
+            border-color: #CE9438;
+            transform: translateY(-50%) scale(1.08);
+            box-shadow: 0 10px 20px rgba(10, 20, 37, 0.35);
+          }
+          .nav-arrow:active { transform: translateY(-50%) scale(0.96); }
+          .arrow-prev { left: 22px; }
+          .arrow-next { right: 22px; }
+
           .dot-btn:hover { background-color: #9CA3AF; }
           .dot-btn.active {
             width: 48px;
@@ -397,6 +446,14 @@ export default function KitchenSection() {
               aspect-ratio: 4 / 3; 
               border-radius: 16px;
             }
+            .nav-arrow {
+              width: 44px;
+              height: 44px;
+              background: rgba(10, 20, 37, 0.85);
+              border-color: rgba(255, 255, 255, 0.4);
+            }
+            .arrow-prev { left: 12px; }
+            .arrow-next { right: 12px; }
           }
 
           /* --- UPGRADED 2x2 TRUST CARDS CSS --- */
@@ -663,6 +720,32 @@ export default function KitchenSection() {
                   </div>
                 ))}
               </div>
+
+              <button
+                type="button"
+                className="nav-arrow arrow-prev"
+                onClick={arrowPrev}
+                onTouchStart={(e) => e.stopPropagation()}
+                onTouchEnd={(e) => e.stopPropagation()}
+                aria-label="Previous slide"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                className="nav-arrow arrow-next"
+                onClick={arrowNext}
+                onTouchStart={(e) => e.stopPropagation()}
+                onTouchEnd={(e) => e.stopPropagation()}
+                aria-label="Next slide"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
             </div>
 
             <div className="slider-indicators">
