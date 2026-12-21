@@ -3,63 +3,58 @@ import { motion, AnimatePresence } from "framer-motion";
 import logo from "../assets/logo.webp";
 
 export default function Loader() {
-  const [isLoading, setIsLoading] = useState(true);
+  // Show the loader only on the first visit of a session (not on every refresh)
+  const [isLoading, setIsLoading] = useState(() => {
+    try {
+      return !sessionStorage.getItem("has_seen_loader");
+    } catch (e) {
+      return true;
+    }
+  });
 
   useEffect(() => {
-    // ---------------------------------------------------------------------------
-    // NOTE FOR PRODUCTION: Uncomment the 4 lines below ONLY when deploying live!
-    // While developing locally, keep it commented out so you can see your loader.
-    // ---------------------------------------------------------------------------
-    // const hasLoaded = sessionStorage.getItem("has_seen_loader");
-    // if (hasLoaded) {
-    //   setIsLoading(false);
-    //   return;
-    // }
+    let alreadySeen = false;
+    try {
+      alreadySeen = !!sessionStorage.getItem("has_seen_loader");
+    } catch (e) {
+      // Storage can be blocked (private mode) - safe to ignore
+    }
+    if (alreadySeen) return;
 
     let isMounted = true;
     const startTime = Date.now();
-    const MIN_LOAD_TIME = 1600; // Guarantees loader stays visible for 1.6 seconds
+    const MIN_LOAD_TIME = 700; // loader is always visible at least this long (ms)
+    const MAX_LOAD_TIME = 1500; // ...and never longer than this (ms)
 
-    const finishLoading = () => {
-      const elapsedTime = Date.now() - startTime;
-      const remainingTime = Math.max(0, MIN_LOAD_TIME - elapsedTime);
+    // Wait only for the fonts (not for every image on the page), but never
+    // longer than MAX_LOAD_TIME.
+    const fontsReady =
+      document.fonts && document.fonts.ready
+        ? Promise.race([
+            document.fonts.ready,
+            new Promise((resolve) => setTimeout(resolve, MAX_LOAD_TIME)),
+          ])
+        : Promise.resolve();
 
-      setTimeout(() => {
-        if (isMounted) {
+    let timer;
+    fontsReady
+      .catch(() => {})
+      .then(() => {
+        const remaining = Math.max(0, MIN_LOAD_TIME - (Date.now() - startTime));
+        timer = setTimeout(() => {
+          if (!isMounted) return;
           try {
             sessionStorage.setItem("has_seen_loader", "true");
           } catch (e) {
-            // Storage can be blocked (private mode) - safe to ignore
+            // ignore
           }
           setIsLoading(false);
-        }
-      }, remainingTime);
-    };
-
-    // Wait for DOM and Web Fonts to settle
-    const handleActualLoad = async () => {
-      try {
-        if (document.fonts && document.fonts.ready) {
-          await document.fonts.ready;
-        }
-      } catch (e) {
-        console.warn("Font loading check skipped:", e);
-      }
-      finishLoading();
-    };
-
-    if (document.readyState === "complete") {
-      handleActualLoad();
-    } else {
-      window.addEventListener("load", handleActualLoad);
-      return () => {
-        isMounted = false;
-        window.removeEventListener("load", handleActualLoad);
-      };
-    }
+        }, remaining);
+      });
 
     return () => {
       isMounted = false;
+      clearTimeout(timer);
     };
   }, []);
 
