@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useRef } from "react";
-import slider1 from "../assets/slider1.jpeg";
-import slider2 from "../assets/slider2.PNG";
-import slider3 from "../assets/slider3.jpeg";
-import slider4 from "../assets/slider4.jpeg";
-import slider5 from "../assets/slider5.jpeg";
+import slider1 from "../assets/slider1.webp";
+import slider2 from "../assets/slider2.webp";
+import slider3 from "../assets/slider3.webp";
+import slider4 from "../assets/slider4.webp";
+import slider5 from "../assets/slider5.webp";
 export default function Slider() {
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);

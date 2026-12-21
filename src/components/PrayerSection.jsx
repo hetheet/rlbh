@@ -10,16 +10,16 @@ import {
   CheckCircle2,
   Power,
 } from "lucide-react";
-import spi1 from "../assets/spi-1.jpeg";
-import spi2 from "../assets/spi-2.jpeg";
-import spi3 from "../assets/spi-3.png";
+import spi1 from "../assets/spi-1.webp";
+import spi2 from "../assets/spi-2.webp";
+import spi3 from "../assets/spi-3.webp";
 
 // ==========================================
 // 1. UPLOAD YOUR JALARAM BAPA IMAGE HERE:
 // Replace the URL below with your local image import, e.g.:
 // import jalaramBapaImg from "../assets/jalaram-bapa.png";
 // ==========================================
-import jalaramBapaImg from "../assets/jalaram.png";
+import jalaramBapaImg from "../assets/jalaram.webp";
 export default function PrayerSection() {
   const [isMobile, setIsMobile] = useState(false);
   const [isDarshanOpen, setIsDarshanOpen] = useState(true);

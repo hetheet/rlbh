@@ -1,11 +1,11 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
-import panipuri from "../assets/panipuri.png";
-import punjabi from "../assets/punjabi.png";
-import pauragdo from "../assets/pauragdo.png";
-import pavbhaji from "../assets/paubhaji.png";
-import bhel from "../assets/bhel.png";
-import undhiyu from "../assets/undhiyu.png";
+import panipuri from "../assets/panipuri.webp";
+import punjabi from "../assets/punjabi.webp";
+import pauragdo from "../assets/pauragdo.webp";
+import pavbhaji from "../assets/paubhaji.webp";
+import bhel from "../assets/bhel.webp";
+import undhiyu from "../assets/undhiyu.webp";
 import {
   ChefHat,
   UtensilsCrossed,
@@ -21,10 +21,10 @@ import {
   Utensils,
   BookOpen,
 } from "lucide-react";
-import k1 from "../assets/k1.jpeg";
-import k2 from "../assets/k2.jpeg";
-import k3 from "../assets/k3.jpeg";
-import k4 from "../assets/k4.jpeg";
+import k1 from "../assets/k1.webp";
+import k2 from "../assets/k2.webp";
+import k3 from "../assets/k3.webp";
+import k4 from "../assets/k4.webp";
 
 export default function KitchenSection() {
   // --- STATE ---

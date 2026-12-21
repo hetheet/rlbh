@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useLayoutEffect, useRef } from "react";
-import logo from "../assets/circle-logo.png";
-import circle1 from "../assets/circle1.jpeg";
-import circle2 from "../assets/circle2.PNG";
+import logo from "../assets/circle-logo.webp";
+import circle1 from "../assets/circle1.webp";
+import circle2 from "../assets/circle2.webp";
 import { useNavigate } from "react-router-dom";
 export default function AboutUsInteractive() {
   const [isMobile, setIsMobile] = useState(false);

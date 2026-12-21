@@ -1,14 +1,14 @@
 import React from "react";
 import { motion } from "framer-motion";
 // IMPORTANT: Update this path to your actual logo file
-import logo from "../assets/circle-logo.png";
-import t2 from "../assets/t2.png";
-import t3 from "../assets/t3.jpeg";
-import t4 from "../assets/t4.png";
-import t5 from "../assets/t5.png";
-import t6 from "../assets/t6.png";
-import t7 from "../assets/t7.png";
-import t8 from "../assets/t8.png";
+import logo from "../assets/circle-logo.webp";
+import t2 from "../assets/t2.webp";
+import t3 from "../assets/t3.webp";
+import t4 from "../assets/t4.webp";
+import t5 from "../assets/t5.webp";
+import t6 from "../assets/t6.webp";
+import t7 from "../assets/t7.webp";
+import t8 from "../assets/t8.webp";
 
 export default function PremiumTrusteesSection() {
   // --- TRUSTEE DATA ---

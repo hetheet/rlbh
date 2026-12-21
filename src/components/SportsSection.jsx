@@ -10,9 +10,9 @@ import {
   CheckCircle2,
   RefreshCw,
 } from "lucide-react";
-import sports1 from "../assets/sports1.png";
-import sports2 from "../assets/sports2.png";
-import sports3 from "../assets/sports3.png";
+import sports1 from "../assets/sports1.webp";
+import sports2 from "../assets/sports2.webp";
+import sports3 from "../assets/sports3.webp";
 
 export default function SportsSection() {
   const [isMobile, setIsMobile] = useState(false);

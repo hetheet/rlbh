@@ -12,9 +12,9 @@ import {
   Home,
   Power,
 } from "lucide-react";
-import lib1 from "../assets/lib1.jpeg";
-import lib2 from "../assets/lib2.jpeg";
-import lib3 from "../assets/lib3.jpeg";
+import lib1 from "../assets/lib1.webp";
+import lib2 from "../assets/lib2.webp";
+import lib3 from "../assets/lib3.webp";
 
 export default function LibrarySection() {
   const [isMobile, setIsMobile] = useState(false);

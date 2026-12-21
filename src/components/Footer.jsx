@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight, MapPin, Phone, Mail } from "lucide-react";
 import logo from "../assets/logo1.webp";
-import boardingBg from "../assets/boarding.png";
+import boardingBg from "../assets/boarding.webp";
 
 export default function Footer() {
   const [isMobile, setIsMobile] = useState(false);

@@ -17,6 +17,8 @@ const IMG_EXT = new Set(['.png', '.jpg', '.jpeg'])
 const BACKUP = path.join(ROOT, '_original-images')
 const MAX_SIZE = 2400
 
+sharp.cache(false) // do not keep files locked (needed on Windows)
+
 const walk = (dir) => {
   if (!fs.existsSync(dir)) return []
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
@@ -25,10 +27,29 @@ const walk = (dir) => {
   })
 }
 
+const moveToBackup = (file) => {
+  const backupPath = path.join(BACKUP, path.relative(ROOT, file))
+  fs.mkdirSync(path.dirname(backupPath), { recursive: true })
+  try {
+    fs.renameSync(file, backupPath)
+  } catch {
+    fs.copyFileSync(file, backupPath) // Windows lock fallback
+    fs.unlinkSync(file)
+  }
+}
+
 const kb = (n) => `${(n / 1024).toFixed(0)} KB`
 const renames = [] // { from: 'g2.PNG', to: 'g2.webp' }
 let before = 0
 let after = 0
+
+// Recover from an earlier interrupted run (originals already in backup)
+for (const f of walk(BACKUP)) {
+  if (!IMG_EXT.has(path.extname(f).toLowerCase())) continue
+  const base = path.basename(f)
+  const webp = base.slice(0, -path.extname(base).length) + '.webp'
+  renames.push({ from: base, to: webp })
+}
 
 const images = IMAGE_DIRS.flatMap(walk).filter((f) => IMG_EXT.has(path.extname(f).toLowerCase()))
 console.log(`Found ${images.length} images\n`)
@@ -39,13 +60,16 @@ for (const file of images) {
   const rel = path.relative(ROOT, file)
 
   if (fs.existsSync(out)) {
-    console.log(`SKIP  ${rel}  (a .webp with the same name already exists)`)
+    // webp was already made by an interrupted run -> just finish the job
+    moveToBackup(file)
+    renames.push({ from: path.basename(file), to: path.basename(out) })
+    console.log(`DONE  ${rel}  (webp already existed, original moved to backup)`)
     continue
   }
 
   const isPng = ext.toLowerCase() === '.png'
   const make = (opts) => {
-    let img = sharp(file).rotate() // keeps iPhone photo orientation correct
+    let img = sharp(fs.readFileSync(file)).rotate() // keeps iPhone photo orientation correct
     if (MAX_SIZE) img = img.resize({ width: MAX_SIZE, height: MAX_SIZE, fit: 'inside', withoutEnlargement: true })
     return img.webp({ effort: 6, ...opts }).toBuffer()
   }
@@ -64,9 +88,7 @@ for (const file of images) {
   }
 
   fs.writeFileSync(out, buf)
-  const backupPath = path.join(BACKUP, path.relative(ROOT, file))
-  fs.mkdirSync(path.dirname(backupPath), { recursive: true })
-  fs.renameSync(file, backupPath)
+  moveToBackup(file)
 
   before += orig
   after += buf.length

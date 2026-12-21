@@ -4,8 +4,8 @@ import { Quote, Sparkles } from "lucide-react";
 // ==========================================
 // UPLOAD YOUR IMAGES HERE:
 // ==========================================
-import exPresidentImg from "../assets/t0.png";
-import logo from "../assets/circle-logo.png"; // Boarding logo for the background
+import exPresidentImg from "../assets/t0.webp";
+import logo from "../assets/circle-logo.webp"; // Boarding logo for the background
 
 export default function SpecialThanks() {
   const [isMobile, setIsMobile] = useState(false);

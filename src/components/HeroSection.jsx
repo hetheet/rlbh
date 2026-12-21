@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import logo from "../assets/circle-logo.png";
-import boardingImg from "../assets/boarding.png";
+import logo from "../assets/circle-logo.webp";
+import boardingImg from "../assets/boarding.webp";
 import { Link } from "react-router-dom";
 export default function PremiumHeroSection() {
   // FIX: Initialize isMobile immediately to prevent the 2-second layout shift

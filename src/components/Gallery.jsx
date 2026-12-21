@@ -3,30 +3,30 @@ import { createPortal } from "react-dom";
 import { X, Maximize2, Sparkles } from "lucide-react";
 
 // --- PHOTO IMPORTS ---
-import g0 from "../assets/g0.jpeg";
-import g1 from "../assets/g1.png";
-import g2 from "../assets/g2.PNG";
-import g007 from "../assets/g007.PNG";
-import g4 from "../assets/g4.PNG";
-import g5 from "../assets/g5.jpeg";
+import g0 from "../assets/g0.webp";
+import g1 from "../assets/g1.webp";
+import g2 from "../assets/g2.webp";
+import g007 from "../assets/g007.webp";
+import g4 from "../assets/g4.webp";
+import g5 from "../assets/g5.webp";
 
 import g7 from "../assets/g7.jpeg";
-import g8 from "../assets/g8.jpeg";
-import g9 from "../assets/g9.jpeg";
-import g10 from "../assets/g10.jpeg";
+import g8 from "../assets/g8.webp";
+import g9 from "../assets/g9.webp";
+import g10 from "../assets/g10.webp";
 
-import g12 from "../assets/g12.png";
-import g13 from "../assets/g13.jpeg";
-import g14 from "../assets/g14.jpeg";
-import g15 from "../assets/g15.jpeg";
-import g16 from "../assets/g16.jpeg";
-import g17 from "../assets/g17.jpeg";
-import g18 from "../assets/g18.jpeg";
-import g19 from "../assets/g19.jpeg";
-import g20 from "../assets/g20.jpeg";
-import g001 from "../assets/g001.png";
-import g002 from "../assets/g002.jpeg";
-import g003 from "../assets/g003.jpeg";
+import g12 from "../assets/g12.webp";
+import g13 from "../assets/g13.webp";
+import g14 from "../assets/g14.webp";
+import g15 from "../assets/g15.webp";
+import g16 from "../assets/g16.webp";
+import g17 from "../assets/g17.webp";
+import g18 from "../assets/g18.webp";
+import g19 from "../assets/g19.webp";
+import g20 from "../assets/g20.webp";
+import g001 from "../assets/g001.webp";
+import g002 from "../assets/g002.webp";
+import g003 from "../assets/g003.webp";
 
 const photos = [
   { id: 1, src: g0, alt: "Shree Rajkot Lohana Boarding House - Campus View" },

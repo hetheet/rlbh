@@ -11,13 +11,13 @@ import {
 } from "lucide-react";
 
 // Import your assets here
-import logo from "../assets/circle-logo.png";
-import boardingImg from "../assets/boarding.png";
-import lib3 from "../assets/lib3.jpeg";
-import k1 from "../assets/k1.jpeg";
-import sports3 from "../assets/sports3.png";
-import g1 from "../assets/g1.png";
-import sp2 from "../assets/spi-2.jpeg";
+import logo from "../assets/circle-logo.webp";
+import boardingImg from "../assets/boarding.webp";
+import lib3 from "../assets/lib3.webp";
+import k1 from "../assets/k1.webp";
+import sports3 from "../assets/sports3.webp";
+import g1 from "../assets/g1.webp";
+import sp2 from "../assets/spi-2.webp";
 export default function MainAboutUs() {
   const [isMobile, setIsMobile] = useState(false);
   const [activeTab, setActiveTab] = useState(0);

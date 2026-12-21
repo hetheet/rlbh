@@ -8,7 +8,7 @@ import {
   Navigation,
 } from "lucide-react";
 import logo from "../assets/logo1.webp";
-import boardingBg from "../assets/boarding.png";
+import boardingBg from "../assets/boarding.webp";
 
 export default function ContactSection() {
   const [isMobile, setIsMobile] = useState(false);
