@@ -252,6 +252,23 @@ export default function PremiumTrusteesSection() {
               grid-template-columns: repeat(2, 1fr);
               gap: 28px;
             }
+            /* Show the full photo (no cropping) on tablets and phones */
+            .trustee-card {
+              width: 100%;
+              max-width: 380px;
+              justify-self: center;
+            }
+            .trustee-image-container {
+              height: auto;
+            }
+            .trustee-image {
+              display: block;
+              height: auto;
+              object-fit: contain;
+            }
+            .trustee-image-fade {
+              height: 40px;
+            }
             .trustees-title {
               font-size: 42px;
             }
@@ -279,7 +296,7 @@ export default function PremiumTrusteesSection() {
               font-size: 16px;
             }
             .trustee-image-container {
-              height: 270px;
+              height: auto;
             }
           }
         `}
