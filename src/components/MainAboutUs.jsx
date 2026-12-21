@@ -58,7 +58,7 @@ export default function MainAboutUs() {
       title: "Premium Kitchen",
       icon: <Coffee size={20} />,
       tag: "Home-Style Dining",
-      desc: "We serve wholesome, freshly prepared Gujarati and continental vegetarian meals three times a day, maintaining the highest hygiene standards.",
+      desc: "We serve wholesome, freshly prepared vegetarian meals in a clean and hygienic kitchen.",
       img: k1,
     },
 
