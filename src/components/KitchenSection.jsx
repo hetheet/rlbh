@@ -175,7 +175,7 @@ export default function KitchenSection() {
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "Crispy pani puri filled with spicy, tangy and sweet flavored water for a refreshing and exciting Wednesday treat.",
+        "Crispy hollow puris filled with spiced potato and chickpea stuffing, served with tangy, spicy mint-flavored water and sweet tamarind chutney.",
       highlights: ["Freshly Prepared", "Crispy & Tangy", "Popular Snack"],
       image: panipuri,
     },
@@ -185,21 +185,21 @@ export default function KitchenSection() {
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "Soft paneer cubes cooked in rich Punjabi-style gravy with aromatic spices, served fresh with hot rotis.",
+        "Fresh paneer cooked Punjabi style with onions, tomatoes and aromatic spices, served hot with flaky lachha paratha.",
       highlights: ["Rich Punjabi Flavor", "Fresh Paneer", "Served Hot"],
       image: punjabi,
     },
     {
       id: 3,
-      title: "Paua Ragda",
+      title: "Pav Ragda",
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "A flavorful Gujarati favorite made with soft poha, spicy ragda, fresh onions and delicious chutneys.",
+        "Soft buttery pav served with hot, spicy white-pea ragda, topped with fresh onions, sev, coriander and tangy chutneys.",
       highlights: [
-        "Authentic Gujarati Taste",
-        "Fresh Ingredients",
-        "Light & Delicious",
+        "Spicy Ragda",
+        "Soft Buttery Pav",
+        "Street-Style Taste",
       ],
       image: pauragdo,
     },
@@ -219,7 +219,7 @@ export default function KitchenSection() {
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "Crunchy bhel prepared with puffed rice, fresh vegetables, tangy chutneys and traditional Indian spices.",
+        "Crunchy bhel made with puffed rice, sev, chopped onions, tomatoes and boiled potato, tossed in tangy tamarind and green chutneys.",
       highlights: ["Crunchy & Fresh", "Tangy Flavors", "Healthy Snack"],
       image: bhel,
     },
@@ -229,7 +229,7 @@ export default function KitchenSection() {
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "Traditional Gujarati Undhiyu prepared with seasonal vegetables and authentic spices for a wholesome feast.",
+        "Traditional Gujarati mixed-vegetable curry of brinjal, potato, green beans and fresh herbs in a green coconut-coriander masala, served with hot rotis.",
       highlights: [
         "Traditional Recipe",
         "Seasonal Vegetables",
