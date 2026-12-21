@@ -215,7 +215,7 @@ export default function KitchenSection() {
       highlights: [
         "Spicy Ragda",
         "Soft Buttery Pav",
-        "Street-Style Taste",
+        "Freshly Prepared",
       ],
       image: pauragdo,
     },
@@ -236,7 +236,7 @@ export default function KitchenSection() {
       tagline: "One Special Item Every Wednesday",
       description:
         "Crunchy bhel made with puffed rice, sev, chopped onions, tomatoes and boiled potato, tossed in tangy tamarind and green chutneys.",
-      highlights: ["Crunchy & Fresh", "Tangy Flavors", "Healthy Snack"],
+      highlights: ["Crunchy & Fresh", "Tangy Flavors", "Fresh & Tasty"],
       image: bhel,
     },
     {
@@ -245,11 +245,11 @@ export default function KitchenSection() {
       category: "Wednesday Grand Treat",
       tagline: "One Special Item Every Wednesday",
       description:
-        "Traditional Gujarati mixed-vegetable curry of brinjal, potato, green beans and fresh herbs in a green coconut-coriander masala, served with hot rotis.",
+        "Traditional Gujarati mixed-vegetable dish cooked with authentic spices and fresh herbs for a wholesome meal.",
       highlights: [
         "Traditional Recipe",
-        "Seasonal Vegetables",
-        "Authentic Gujarati Dish",
+        "Mixed Vegetables",
+        "Gujarati Dish",
       ],
       image: undhiyu,
     },
