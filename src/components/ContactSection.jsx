@@ -42,14 +42,14 @@ export default function ContactSection() {
       icon: <MapPin size={22} />,
       title: "Campus Location",
       content:
-        "8, Rajputpara Main Road, Rajputpara - 8, Bhakti Nagar, Rajkot, Gujarat — 360001",
+        "8, Rajputpara Main Road, Rajkot, Gujarat — 360001",
       actionText: "Visit Us Now",
       badge: "Headquarters",
     },
     {
       icon: <Phone size={22} />,
       title: "Phone Assistance",
-      content: "0281 222 9985\n0281 222 8449",
+      content: "0281 222 8449",
       subContent: "Direct administrative office line",
       link: "tel:02812229985",
       actionText: "Call Office Now",
@@ -431,7 +431,7 @@ export default function ContactSection() {
                     fontFamily="'Inter', sans-serif"
                     dominantBaseline="central"
                   >
-                    • EST 1896 • BHAKTI NAGAR • RAJKOT
+                    • EST 1896 • RAJKOT
                   </textPath>
                 </text>
               </svg>

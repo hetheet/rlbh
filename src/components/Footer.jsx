@@ -338,7 +338,7 @@ export default function Footer() {
                     className="contact-text"
                     style={{ transition: "color 0.2s" }}
                   >
-                    8, Rajputpara Main Road, Rajputpara - 8, Bhakti Nagar,
+                    8, Rajputpara Main Road,
                     Rajkot, Gujarat — 360001
                   </span>
                 </div>
@@ -359,17 +359,7 @@ export default function Footer() {
                       gap: "4px",
                     }}
                   >
-                    <a
-                      href="tel:02812229985"
-                      style={{
-                        textDecoration: "none",
-                        color: "inherit",
-                        transition: "color 0.2s",
-                      }}
-                      className="contact-hover contact-text"
-                    >
-                      0281 222 9985
-                    </a>
+                
 
                     <a
                       href="tel:02812228449"
